@@ -21,4 +21,10 @@ git add nome-do-arquivo
 git commit -m 'primeiro commit'
 ~~~~
 
-### 4.
+### 4. Configurar as credenciais do Git
+
+~~~ bash
+git config user.name 'nome.do-usuario'
+git config user.email 'email-do-usuario'
+~~~
+
